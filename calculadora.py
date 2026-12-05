@@ -27,7 +27,7 @@ while True:
          print(f"A divisão de {numero1} e {numero2} é {dividir}")
    else:
        print("Comando inválido, tente \"somar\", \"subtrair\", \"dividir\" ou \"multiplicar\".")
-   sair = input("Digite \"sair\" para encerrar o programa ou clique enter para continuar").lower()
+   sair = input("Digite \"sair\" para encerrar o programa ou clique enter para continuar ").lower()
    if sair == "sair":
        break
    
